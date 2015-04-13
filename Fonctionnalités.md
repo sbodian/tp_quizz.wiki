@@ -9,15 +9,15 @@
 2. Le joueur est soit :
     1. Un Membre : 
        il peut :
-       -se logger*, 
-       -jouer, 
-       -s’entraîner (apprentissage), 
-       -faire un contrôle, 
-       -voir son score et voir la correction
+       * se logger, 
+       * jouer, 
+       * s’entraîner (apprentissage), 
+       * faire un contrôle, 
+       * voir son score et voir la correction
     1. ou un Visiteur : 
-      il peut 
-      -jouer, 
-      -faire un contrôle, 
-      -voir son score
+      il peut :
+      * jouer, 
+      * faire un contrôle, 
+      * voir son score
 
 
